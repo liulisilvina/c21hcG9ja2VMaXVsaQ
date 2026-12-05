@@ -12,49 +12,55 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Liuli =====
-[1]Liuli       |03:42:09 | 04-12-2026| login OK @liulisilvina | score=3970 rank=1623
-[1]Liuli       |03:42:09 | 04-12-2026| serverTime=2026-12-04T03:42:08.000Z local=2026-12-04T03:42:09.104Z
+[1]Liuli       |11:18:09 | 05-12-2026| login OK @liulisilvina | score=4050 rank=1560
+[1]Liuli       |11:18:09 | 05-12-2026| serverTime=2026-12-05T11:18:09.000Z local=2026-12-05T11:18:09.785Z
 --> [1]Liuli menjalankan: Claim Daily
-[1]Liuli       |03:42:11 | 04-12-2026| daily: OK +10 poin score=3980
---> [1]Liuli menjalankan: Auto All Tasks (7 pending)
-[1]Liuli       |03:42:12 | 04-12-2026| [1/7] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/liulisilvina/status/2128695777539289978
-[1]Liuli       |03:42:12 | 04-12-2026| delay 10s...
-[1]Liuli       |03:42:24 | 04-12-2026| [2/7] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/liulisilvina/status/2128696018211912247
-[1]Liuli       |03:42:24 | 04-12-2026| delay 10s...
-[1]Liuli       |03:42:36 | 04-12-2026| [3/7] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/liulisilvina/status/2128696164499409775
-[1]Liuli       |03:42:36 | 04-12-2026| delay 10s...
-[1]Liuli       |03:42:47 | 04-12-2026| [4/7] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/liulisilvina/status/2128695910538418545
-[1]Liuli       |03:42:47 | 04-12-2026| delay 10s...
-[1]Liuli       |03:42:59 | 04-12-2026| [5/7] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/liulisilvina/status/2128696090229083297
-[1]Liuli       |03:42:59 | 04-12-2026| delay 10s...
-[1]Liuli       |03:43:11 | 04-12-2026| [6/7] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/liulisilvina/status/2128696012539994420
-[1]Liuli       |03:43:11 | 04-12-2026| delay 10s...
-[1]Liuli       |03:43:23 | 04-12-2026| [7/7] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/liulisilvina/status/2128696097167282185
-[1]Liuli       |03:43:23 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Liuli       |03:43:24 | 04-12-2026| [1/1] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128677780233896 | proof=https://x.com/liulisilvina/status/2128696371930836963
+[1]Liuli       |11:18:14 | 05-12-2026| daily ERROR: daily http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+--> [1]Liuli menjalankan: Auto All Tasks (11 pending)
+[1]Liuli       |11:18:16 | 05-12-2026| [1/11] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/liulisilvina/status/2129173026012705130
+[1]Liuli       |11:18:16 | 05-12-2026| delay 10s...
+[1]Liuli       |11:18:28 | 05-12-2026| [2/11] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/liulisilvina/status/2129173271238763630
+[1]Liuli       |11:18:28 | 05-12-2026| delay 10s...
+[1]Liuli       |11:18:39 | 05-12-2026| [3/11] b806019c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/liulisilvina/status/2129173303594109921
+[1]Liuli       |11:18:39 | 05-12-2026| delay 10s...
+[1]Liuli       |11:18:51 | 05-12-2026| [4/11] 6336439d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/liulisilvina/status/2129173104028105063
+[1]Liuli       |11:18:51 | 05-12-2026| delay 10s...
+[1]Liuli       |11:19:02 | 05-12-2026| [5/11] fbed8b9e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/liulisilvina/status/2129173157322116534
+[1]Liuli       |11:19:02 | 05-12-2026| delay 10s...
+[1]Liuli       |11:19:14 | 05-12-2026| [6/11] bd9297c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/liulisilvina/status/2129173146037183666
+[1]Liuli       |11:19:14 | 05-12-2026| delay 10s...
+[1]Liuli       |11:19:25 | 05-12-2026| [7/11] 46c286f4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/liulisilvina/status/2129173173374324501
+[1]Liuli       |11:19:25 | 05-12-2026| delay 10s...
+[1]Liuli       |11:19:36 | 05-12-2026| [8/11] 6f902677 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/liulisilvina/status/2129173397005684336
+[1]Liuli       |11:19:36 | 05-12-2026| delay 10s...
+[1]Liuli       |11:19:48 | 05-12-2026| [9/11] 8d90e373 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/liulisilvina/status/2129173306402289930
+[1]Liuli       |11:19:48 | 05-12-2026| delay 10s...
+[1]Liuli       |11:19:59 | 05-12-2026| [10/11] 70790657 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/liulisilvina/status/2129173555169991144
+[1]Liuli       |11:19:59 | 05-12-2026| delay 10s...
+[1]Liuli       |11:20:11 | 05-12-2026| [11/11] 1239d05e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/liulisilvina/status/2129173604304182074
+[1]Liuli       |11:20:11 | 05-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Liuli       |11:20:12 | 05-12-2026| [1/1] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129157354012979 | proof=https://x.com/liulisilvina/status/2129173723389571887
 --> [1]Liuli menjalankan: Watch Anime
-[1]Liuli       |03:43:24 | 04-12-2026| watch: semua video sudah completed
+[1]Liuli       |11:20:12 | 05-12-2026| watch: semua video sudah completed
 --> [1]Liuli menjalankan: Read Article
-[1]Liuli       |03:43:26 | 04-12-2026| news: 35/38 artikel selesai dibaca
-[1]Liuli       |03:43:26 | 04-12-2026| mint eligibility: {"userId":"2011429529190076417","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@liulisilvina","status":"submitted","revision":"f5f3677c-3fc9-4dfa-aad3-9f251c4d3
-[1]Liuli       |03:43:32 | 04-12-2026| news [1/3] oshi-claim-how-to-2026-12: OK completed=36
-[1]Liuli       |03:43:41 | 04-12-2026| news [2/3] oshi-cashtag-on-x-2026-12: OK completed=37
-[1]Liuli       |03:43:49 | 04-12-2026| news [3/3] oshi-cashback-swap-2026-12: OK completed=38
+[1]Liuli       |11:20:13 | 05-12-2026| news: 38/38 artikel selesai dibaca
+[1]Liuli       |11:20:14 | 05-12-2026| mint eligibility: {"userId":"2011429529190076417","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@liulisilvina","status":"submitted","revision":"f5f3677c-3fc9-4dfa-aad3-9f251c4d3
+[1]Liuli       |11:20:14 | 05-12-2026| news: semua artikel sudah dibaca
 --> [1]Liuli menjalankan: Quiz Anime
 --> [1]Liuli menjalankan: Music Missions (realtime, bisa lama!)
-[1]Liuli       |03:43:53 | 04-12-2026| music: kedua misi sudah tercapai, stop
-[1]Liuli       |03:43:53 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Liuli       |03:43:53 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Liuli       |03:43:53 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Liuli       |11:20:16 | 05-12-2026| music: kedua misi sudah tercapai, stop
+[1]Liuli       |11:20:16 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Liuli       |11:20:16 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Liuli       |11:20:16 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Liuli menjalankan: Claim Missions
-[1]Liuli       |03:43:53 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Liuli       |03:43:53 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Liuli       |03:43:53 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Liuli       |11:20:16 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Liuli       |11:20:16 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Liuli       |11:20:16 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Liuli menjalankan: Check Eligibility
 
 --- eligibility [1]Liuli ---
-  @liulisilvina | score=3970 rank=1623
-  tasks    [############--------] 11/18
+  @liulisilvina | score=4050 rank=1560
+  tasks    [######--------------] 5/16
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -65,17 +71,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Liuli menjalankan: Read Manga
-[1]Liuli       |03:43:56 | 04-12-2026| manga: 0/13 chapter belum completed
+[1]Liuli       |11:20:18 | 05-12-2026| manga: 0/13 chapter belum completed
 --> [1]Liuli menjalankan: Get Gift
-[1]Liuli       |03:43:58 | 04-12-2026| gift: 3/12 belum diterima
-[1]Liuli       |03:43:59 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Liuli       |03:44:01 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Liuli       |03:44:04 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Liuli       |11:20:20 | 05-12-2026| gift: 3/12 belum diterima
+[1]Liuli       |11:20:21 | 05-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Liuli       |11:20:23 | 05-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Liuli       |11:20:26 | 05-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Liuli menjalankan: Setup Profile
-[1]Liuli       |03:44:06 | 04-12-2026| profile: bio="https://x.com/liulisilvina" fav=amato rewardAt=1791716688
-[1]Liuli       |03:44:06 | 04-12-2026| profile: bonus sudah diklaim, skip
+[1]Liuli       |11:20:28 | 05-12-2026| profile: bio="https://x.com/liulisilvina" fav=amato rewardAt=1791716688
+[1]Liuli       |11:20:28 | 05-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Liuli menjalankan: Bind Wallet
-[1]Liuli       |03:44:07 | 04-12-2026| wallet: sudah terikat EU8u5MAoYu... (solana)
+[1]Liuli       |11:20:29 | 05-12-2026| wallet: sudah terikat EU8u5MAoYu... (solana)
 
 == RINGKASAN ==
-- Liuli: daily=claimed | tasks OK 8/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 3 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Liuli: daily=- | tasks OK 12/12 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
